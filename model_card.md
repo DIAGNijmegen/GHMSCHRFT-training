@@ -86,14 +86,15 @@ The model predicts 24 PHI categories:
 
 ## How to Get Started
 
-For the full de-identification pipeline (PHI detection + Dutch surrogate replacement), use the Docker image:
+For the full de-identification pipeline (PHI detection + Dutch surrogate replacement), build the Docker image from https://github.com/DIAGNijmegen/GHMSCHRFT (the build downloads these weights):
 
 ```bash
+git clone https://github.com/DIAGNijmegen/GHMSCHRFT && cd GHMSCHRFT
+docker build -t ghmschrft .
 docker run --rm --gpus all \
     -v /path/to/input:/input \
     -v /path/to/output:/output \
-    lmmasters/ghmschrft-inference:latest \
-    python process.py --input /input/docker_input.jsonl --output /output/
+    ghmschrft python process.py --input /input/docker_input.jsonl --output /output/
 ```
 
 Input format: JSONL with `{"uid": "...", "text": "..."}` per line.

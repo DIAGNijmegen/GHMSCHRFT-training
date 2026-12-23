@@ -1,0 +1,15 @@
+internal test: 980 reports, 319 longer than 510 subwords (max 3719)
+  spans in single-window reports: 1623, detection recall 0.990
+  multi-window reports, windows anchored at the start; best context to the nearer window edge:
+    64-127                 spans    11  detection recall 1.000
+    >= 128                 spans  3265  detection recall 0.980
+  multi-window reports, windows anchored at the end; best context to the nearer window edge:
+    64-127                 spans    12  detection recall 1.000
+    >= 128                 spans  3264  detection recall 0.980
+external test: 340 reports, 116 longer than 510 subwords (max 2747)
+  spans in single-window reports: 681, detection recall 0.987
+  multi-window reports, windows anchored at the start; best context to the nearer window edge:
+    64-127                 spans     1  detection recall 1.000
+    >= 128                 spans  1136  detection recall 0.985
+  multi-window reports, windows anchored at the end; best context to the nearer window edge:
+    >= 128                 spans  1137  detection recall 0.985

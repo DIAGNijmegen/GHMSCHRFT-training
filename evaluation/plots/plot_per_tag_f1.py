@@ -139,8 +139,10 @@ def tag_color(tag):
 
 plt.rcParams.update(
     {
+        "pdf.fonttype": 42,  # embed TrueType, not Type 3
+        "ps.fonttype": 42,
         "font.family": "sans-serif",
-        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+        "font.sans-serif": ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"],
         "font.size": 13,
         "axes.labelsize": 14,
         "axes.titlesize": 14,
@@ -517,7 +519,8 @@ def draw_panel(
             title="Gold spans",
             frameon=True,
             edgecolor="#cccccc",
-            loc="lower right",
+            loc="lower left",
+            bbox_to_anchor=(0.24, 0.0),  # beside the category legend, clear of the low-precision tags
             fontsize=11,
             title_fontsize=12,
             labelspacing=1.4,
@@ -655,6 +658,9 @@ def main():
     total = defaultdict(int)
 
     n_cases = 0
+    # 'main' already holds every internal report; the per-hospital subsets
+    # (zgt, rumc_*) repeat them, so only the two test sets are counted.
+    all_cases = {k: v for k, v in all_cases.items() if k in ("main", "jbz")}
     for subset, cases in all_cases.items():
         accumulate(cases, tp, fp, fn, total)
         n_cases += len(cases)

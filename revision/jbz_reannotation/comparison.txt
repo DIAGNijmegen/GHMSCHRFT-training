@@ -1,0 +1,27 @@
+== Checks
+  pretags_exact_text: 13
+  pretags_mapped_by_similarity: 17
+  reports: 30
+
+== Agreement, re-annotation against gold (30 reports)
+  character-level kappa (PHI vs not): 0.927
+  span F1, exact boundaries and tag:  0.8914
+  span F1, exact boundaries only:     0.8969
+
+  type           new  gold  new only  gold only  not pre-tagged
+  SEH             46    55         0          9               0
+  pathology      121   133         6         18               6
+  radiology        2     2         0          0               0
+
+== PHI in the re-annotation that the gold standard lacks (before adjudication)
+  6 of 169 spans = 3.6%   binomial 95% 1.3 to 7.6%   report bootstrap 95% 1.1 to 6.3%
+  by tag: <DATUM> new-only 6 / gold-only 4, <PERSOON> new-only 0 / gold-only 5, <PERSOONAFKORTING> new-only 0 / gold-only 12, <PLAATS> new-only 0 / gold-only 1, <TIJD> new-only 0 / gold-only 1, <ZIEKENHUIS> new-only 0 / gold-only 4
+
+== GHMSCHRFT token-coverage detection on these 30 reports (cases-file predictions)
+  vs_gold                 189 / 190   = 0.995   unaligned 0
+  vs_reannotation         163 / 169   = 0.964   unaligned 0
+  new_not_in_pretags        0 / 6     = 0.000   unaligned 0
+  new_only                  0 / 6     = 0.000   unaligned 0
+
+Counts saved to revision\jbz_reannotation\comparison.json
+Span list for adjudication (CONTAINS TEXT, do not paste): <home>\Documents\report_anonymizer\JBZ_orig\reannotation\review_disagreements.txt

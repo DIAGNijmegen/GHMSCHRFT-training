@@ -1,0 +1,172 @@
+{
+  "info": {
+    "first_pass_reports": 1208,
+    "final_reports": 1197,
+    "matched_by_uid": 1196,
+    "only_first_pass": 12,
+    "only_final": 1,
+    "duplicate_uids_skipped": {
+      "first": 0,
+      "final": 0
+    },
+    "zgt_test_cases_in_cases_file": 239,
+    "reports_with_identical_text": 1195,
+    "first_pass_spans_whose_text_differs_in_final": 0,
+    "test_reports_scored": 239,
+    "test_tokens_not_found_in_final_text": 0,
+    "sanity_final_spans_vs_case_gold_tags": {
+      "gold_tokens_tagged": 2675
+    },
+    "reports_with_at_least_one_added_span": {
+      "test": 0,
+      "test_docs": 239,
+      "train_val": 0,
+      "train_val_docs": 957
+    }
+  },
+  "final_spans_by_class": {
+    "<ADRES>": {
+      "kept_exact": 26
+    },
+    "<AGBNUMMER>": {
+      "kept_exact": 285
+    },
+    "<BEDRIJF>": {
+      "kept_exact": 11
+    },
+    "<BIGNUMMER>": {
+      "kept_exact": 219
+    },
+    "<BSN>": {
+      "kept_exact": 27
+    },
+    "<DATUM>": {
+      "kept_exact": 6181,
+      "kept_rebounded": 2
+    },
+    "<DOCUMENTID>": {
+      "kept_exact": 1217
+    },
+    "<DOCUMENTNUMMER>": {
+      "kept_exact": 1241
+    },
+    "<EMAIL>": {
+      "kept_exact": 2
+    },
+    "<IBAN>": {
+      "kept_exact": 1
+    },
+    "<LEEFTIJD>": {
+      "kept_exact": 323
+    },
+    "<PATIENTNUMMER>": {
+      "kept_exact": 43
+    },
+    "<PERSOON>": {
+      "kept_exact": 2295
+    },
+    "<PERSOONAFKORTING>": {
+      "kept_exact": 3
+    },
+    "<PHINUMMER>": {
+      "kept_exact": 141
+    },
+    "<PLAATS>": {
+      "kept_exact": 69
+    },
+    "<RAPPORT_ID>": {
+      "kept_exact": 2
+    },
+    "<STUDIE_NAAM>": {
+      "kept_exact": 35
+    },
+    "<TELEFOONNUMMER>": {
+      "kept_exact": 59
+    },
+    "<TIJD>": {
+      "kept_exact": 472
+    },
+    "<URL>": {
+      "kept_exact": 3
+    },
+    "<ZIEKENHUIS>": {
+      "kept_exact": 695
+    },
+    "ALL": {
+      "kept_exact": 13350,
+      "kept_rebounded": 2
+    }
+  },
+  "first_pass_spans_removed_in_second_pass": {
+    "<DATUM>": 1,
+    "ALL": 1
+  },
+  "ghmschrft_detection_test": {
+    "first_pass": {
+      "<ADRES>": {
+        "detected": 7
+      },
+      "<AGBNUMMER>": {
+        "detected": 42
+      },
+      "<BEDRIJF>": {
+        "missed": 1,
+        "detected": 1
+      },
+      "<BIGNUMMER>": {
+        "detected": 35
+      },
+      "<BSN>": {
+        "detected": 7
+      },
+      "<DATUM>": {
+        "detected": 1254,
+        "missed": 10
+      },
+      "<DOCUMENTID>": {
+        "detected": 245
+      },
+      "<DOCUMENTNUMMER>": {
+        "detected": 252
+      },
+      "<LEEFTIJD>": {
+        "detected": 66,
+        "missed": 5
+      },
+      "<PATIENTNUMMER>": {
+        "detected": 10,
+        "missed": 1
+      },
+      "<PERSOON>": {
+        "detected": 412,
+        "missed": 15
+      },
+      "<PHINUMMER>": {
+        "detected": 30,
+        "missed": 1
+      },
+      "<PLAATS>": {
+        "missed": 2,
+        "detected": 11
+      },
+      "<STUDIE_NAAM>": {
+        "detected": 8
+      },
+      "<TELEFOONNUMMER>": {
+        "detected": 14
+      },
+      "<TIJD>": {
+        "detected": 87,
+        "missed": 9
+      },
+      "<ZIEKENHUIS>": {
+        "missed": 12,
+        "detected": 138
+      },
+      "ALL": {
+        "detected": 2619,
+        "missed": 56
+      }
+    }
+  }
+}

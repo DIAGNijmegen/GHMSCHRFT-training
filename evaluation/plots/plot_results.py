@@ -71,8 +71,10 @@ DATASET_LABELS = {
 }
 
 plt.rcParams.update({
+    "pdf.fonttype":     42,   # embed TrueType, not Type 3 (sharp text in every viewer)
+    "ps.fonttype":      42,
     "font.family":        "sans-serif",
-    "font.sans-serif":    ["Arial", "Helvetica", "DejaVu Sans"],
+    "font.sans-serif":    ["Arial", "Liberation Sans", "Helvetica", "DejaVu Sans"],
     "font.size":          8,
     "axes.labelsize":     8,
     "axes.titlesize":     9,

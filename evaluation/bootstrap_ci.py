@@ -42,6 +42,7 @@ SYS_KEY = {
     "GHMSCHRFT":               "GHMSCHRFT",
     "DEDUCE":                  "deduce",
     "RRA":                     "rra",
+    "deidentify":              "deidentify",
     "OpenAI Privacy Filter":   "privacy_filter",
     "Nemotron Privacy Filter": "nemotron",
 }
@@ -376,6 +377,7 @@ def main():
     for _name, _tool, _key in [
         ("DEDUCE",                  "deduce",         "deduce_labels"),
         ("RRA",                     "rra",            "rra_labels"),
+        ("deidentify",              "deidentify",     "deidentify_labels"),
         ("OpenAI Privacy Filter",   "privacy_filter", "privacy_filter_labels"),
         ("Nemotron Privacy Filter", "nemotron",       "nemotron_labels"),
     ]:

@@ -33,7 +33,7 @@ Steps:
         docker run --rm --gpus all `
             -v <repo>/evaluation/readerstudy/output:/input `
             -v <repo>/evaluation/readerstudy/output/docker_output:/output `
-            lmmasters/ghmschrft-inference:latest `
+            ghmschrft  # built from github.com/DIAGNijmegen/GHMSCHRFT `
             python process.py --input /input/docker_input.jsonl --output /output/
 
     3. Finalize — select cases and produce doccano files:
@@ -215,7 +215,7 @@ def prepare(cases_file: Path, output_dir: Path = OUTPUT_DIR):
     print(f"  docker run --rm --gpus all \\")
     print(f"      -v <repo>/{output_dir}:/input \\")
     print(f"      -v <repo>/{output_dir}/docker_output:/output \\")
-    print(f"      lmmasters/ghmschrft-inference:latest \\")
+    print(f"      ghmschrft \\")
     print(f"      python process.py --input /input/docker_input.jsonl --output /output/")
     print()
     print("Then run:")

@@ -23,3 +23,13 @@ evaluation/measurement_loss/
 
 # Backups written by revision/apply_revision_patches.py
 *.bak
+
+# Local review sheets with report text (never commit)
+local_review/
+evaluation/baselines/deduce/lookup_*/
+evaluation/baselines/deduce/predictions_*.json
+
+# Reader-study reanalysis outputs hold PHI fragments and report UIDs (never commit)
+revision/reader_study_reanalysis/
+# Report UIDs of the JBZ re-annotation sample (identifiers, never commit)
+revision/jbz_reannotation/sample.json

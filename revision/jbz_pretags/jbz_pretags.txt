@@ -1,0 +1,44 @@
+== Matching and checks
+  annotated_reports: 400
+  jbz_cases_in_cases_file: 340
+  jbz_cases_matched: 158
+  jbz_cases_not_matched_to_annotations: 182
+  reports_compared: 400
+  reports_with_an_added_span: 4
+  sanity_annotated_span_tagged_in_case_gold: 165
+  GHMSCHRFT JBZ detection recall in cases file: 1807/1818 = 0.9939
+
+== Final JBZ annotations against the preliminary model's pre-tags
+  tag                       total  exact  retag rebound  added  added%  pretag removed
+  ALL                        1843   1759     60      19      5    0.3%              25
+  <DATUM>                     825    814      2       7      2    0.2%               6
+  <PERSOON>                   488    471      5      10      2    0.4%               5
+  <ACCREDATIE_NUMMER>         100    100      0       0      0    0.0%               0
+  <LEEFTIJD>                   78     77      0       0      1    1.3%               0
+  <PERSOONAFKORTING>           77     77      0       0      0    0.0%               9
+  <PATIENTNUMMER>              70     29     41       0      0    0.0%               0
+  <RAPPORT_ID.T_NUMMER>        62     62      0       0      0    0.0%               0
+  <TIJD>                       59     59      0       0      0    0.0%               2
+  <RAPPORT_ID.C_NUMMER>        41     41      0       0      0    0.0%               0
+  <TELEFOONNUMMER>             21      9     10       2      0    0.0%               0
+  <ZIEKENHUIS>                 12     10      2       0      0    0.0%               1
+  <PLAATS>                      5      5      0       0      0    0.0%               0
+  <BIGNUMMER>                   3      3      0       0      0    0.0%               0
+  <PHINUMMER>                   2      2      0       0      0    0.0%               2
+
+  by report type
+  radiology                   133    132      0       1      0    0.0%               3
+  pathology                  1123   1055     58       9      1    0.1%              10
+  SEH                         587    572      2       9      4    0.7%              12
+
+== GHMSCHRFT token-coverage detection on JBZ, by whether the pre-tagging had the span
+  group               tag                       spans  detected  recall
+  pretagged           ALL                         165       165   1.000
+  pretagged           <DATUM>                     129       129   1.000
+  pretagged           <LEEFTIJD>                   16        16   1.000
+  pretagged           <TIJD>                       12        12   1.000
+  pretagged           <PERSOONAFKORTING>            6         6   1.000
+  pretagged           <ZIEKENHUIS>                  1         1   1.000
+  pretagged           <PLAATS>                      1         1   1.000
+  pretagged_by_type   SEH                          88        88   1.000
+  pretagged_by_type   radiology                    77        77   1.000

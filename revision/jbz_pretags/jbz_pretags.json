@@ -1,0 +1,139 @@
+{
+  "info": {
+    "annotated_reports": 400,
+    "reports_compared": 400,
+    "reports_with_an_added_span": 4,
+    "jbz_cases_in_cases_file": 340,
+    "jbz_cases_not_matched_to_annotations": 182,
+    "jbz_cases_matched": 158,
+    "sanity_annotated_span_tagged_in_case_gold": 165
+  },
+  "by_tag": {
+    "<DATUM>": {
+      "kept_exact": 814,
+      "kept_retagged": 2,
+      "added": 2,
+      "kept_rebounded": 7
+    },
+    "ALL": {
+      "kept_exact": 1759,
+      "kept_rebounded": 19,
+      "kept_retagged": 60,
+      "added": 5
+    },
+    "<PERSOON>": {
+      "kept_exact": 471,
+      "kept_rebounded": 10,
+      "kept_retagged": 5,
+      "added": 2
+    },
+    "<TIJD>": {
+      "kept_exact": 59
+    },
+    "<PHINUMMER>": {
+      "kept_exact": 2
+    },
+    "<PATIENTNUMMER>": {
+      "kept_exact": 29,
+      "kept_retagged": 41
+    },
+    "<RAPPORT_ID.C_NUMMER>": {
+      "kept_exact": 41
+    },
+    "<PERSOONAFKORTING>": {
+      "kept_exact": 77
+    },
+    "<ACCREDATIE_NUMMER>": {
+      "kept_exact": 100
+    },
+    "<RAPPORT_ID.T_NUMMER>": {
+      "kept_exact": 62
+    },
+    "<BIGNUMMER>": {
+      "kept_exact": 3
+    },
+    "<TELEFOONNUMMER>": {
+      "kept_retagged": 10,
+      "kept_exact": 9,
+      "kept_rebounded": 2
+    },
+    "<ZIEKENHUIS>": {
+      "kept_exact": 10,
+      "kept_retagged": 2
+    },
+    "<LEEFTIJD>": {
+      "kept_exact": 77,
+      "added": 1
+    },
+    "<PLAATS>": {
+      "kept_exact": 5
+    }
+  },
+  "by_type": {
+    "radiology": {
+      "kept_exact": 132,
+      "kept_rebounded": 1,
+      "removed": 3
+    },
+    "pathology": {
+      "kept_exact": 1055,
+      "kept_retagged": 58,
+      "removed": 10,
+      "kept_rebounded": 9,
+      "added": 1
+    },
+    "SEH": {
+      "kept_exact": 572,
+      "removed": 12,
+      "kept_rebounded": 9,
+      "kept_retagged": 2,
+      "added": 4
+    }
+  },
+  "pretags_removed_by_annotators": {
+    "<PHINUMMER>": 2,
+    "ALL": 25,
+    "<PERSOONAFKORTING>": 9,
+    "<PERSOON>": 5,
+    "<DATUM>": 6,
+    "<TIJD>": 2,
+    "<ZIEKENHUIS>": 1
+  },
+  "ghmschrft_overall_jbz_detection_from_cases": {
+    "detected": 1807,
+    "missed": 11
+  },
+  "ghmschrft_detection": {
+    "pretagged": {
+      "<DATUM>": {
+        "detected": 129
+      },
+      "ALL": {
+        "detected": 165
+      },
+      "<PERSOONAFKORTING>": {
+        "detected": 6
+      },
+      "<LEEFTIJD>": {
+        "detected": 16
+      },
+      "<TIJD>": {
+        "detected": 12
+      },
+      "<ZIEKENHUIS>": {
+        "detected": 1
+      },
+      "<PLAATS>": {
+        "detected": 1
+      }
+    },
+    "pretagged_by_type": {
+      "SEH": {
+        "detected": 88
+      },
+      "radiology": {
+        "detected": 77
+      }
+    }
+  }
+}

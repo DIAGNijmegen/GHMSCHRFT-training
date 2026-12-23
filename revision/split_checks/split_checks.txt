@@ -1,0 +1,86 @@
+PART 1  PHI spans per category and split
+  reports: train orig 3153, train HIPS 3153, train synth 50, val orig 788, val HIPS 788, internal test 980, external test 340
+  tag                     train orig    train HIPS   train synth      val orig      val HIPS internal test external test
+  DATUM                         7579          7579           120          1804          1804          2406           807
+  PERSOON                       1957          1957            65           511           511           592           482
+  PERSOONAFKORTING              1432          1432             0           376           376           429            77
+  ZIEKENHUIS                     832           832            96           185           185           265            12
+  DOCUMENTNUMMER                 791           791             0           199           199           252             0
+  DOCUMENTID                     780           780             0           194           194           245             0
+  RAPPORT_ID                     507           507             0           179           179           198           103
+  ACCREDATIE_NUMMER              406           406             0            86            86           111           100
+  TIJD                           388           388             3            98            98           129            58
+  LEEFTIJD                       227           227            10            58            58            72            78
+  AGBNUMMER                      196           196             0            47            47            42             0
+  BIGNUMMER                      148           148             0            36            36            35             3
+  PHINUMMER                       99            99             1            24            24            35             2
+  TELEFOONNUMMER                  58            58             0            14            14            28            21
+  PLAATS                          47            47             0             9             9            13             5
+  STUDIE_NAAM                     32            32            64             6             6             8             0
+  PATIENTNUMMER                   26            26             0             6             6            11            70
+  URL                             21            21            72             6             6             8             0
+  ADRES                           16            16            57             3             3            11             0
+  BSN                             16            16            51             4             4             7             0
+  BEDRIJF                          3             3            72             6             6             2             0
+  EMAIL                            1             1             0             1             1             0             0
+  IBAN                             1             1            56             0             0             0             0
+  total                        15563         15563           667          3852          3852          4899          1818
+  train orig reports by source: {'RUMC pathology': 640, 'RUMC radiology': 763, 'ZGT': 766, 'RUMC radiology old': 984}
+
+PART 2  closest training report (Jaccard of 5-word sequences, MinHash 128); compared against 3203 original and synthetic training reports
+  internal test: 980 reports, identical word sequence in training: 1, median max-similarity 0.03
+    similarity >= 0.9   {'reports': 3, 'spans': 0, 'f1': 0, 'det_recall': None}
+    similarity 0.7-0.9  {'reports': 5, 'spans': 26, 'f1': 0.9434, 'det_recall': 0.9615}
+    similarity 0.5-0.7  {'reports': 4, 'spans': 10, 'f1': 0.8571, 'det_recall': 0.9}
+    similarity 0.3-0.5  {'reports': 20, 'spans': 81, 'f1': 0.9689, 'det_recall': 0.9753}
+    similarity < 0.3    {'reports': 948, 'spans': 4782, 'f1': 0.9422, 'det_recall': 0.9837}
+    >= 0.5 together: {'reports': 12, 'spans': 36, 'f1': 0.9189, 'det_recall': 0.9444}
+    <  0.5 together: {'reports': 968, 'spans': 4863, 'f1': 0.9427, 'det_recall': 0.9835}
+  external test: 340 reports, identical word sequence in training: 0, median max-similarity 0.01
+    similarity >= 0.9   {'reports': 0}
+    similarity 0.7-0.9  {'reports': 0}
+    similarity 0.5-0.7  {'reports': 0}
+    similarity 0.3-0.5  {'reports': 0}
+    similarity < 0.3    {'reports': 340, 'spans': 1818, 'f1': 0.9503, 'det_recall': 0.9857}
+    >= 0.5 together: -
+    <  0.5 together: {'reports': 340, 'spans': 1818, 'f1': 0.9503, 'det_recall': 0.9857}
+
+PART 3  test PHI strings already labeled in training (any category, case-insensitive)
+  internal test
+    all                  seen  2554 det 0.988   unseen  2345 det 0.978
+    DATUM                seen  1496 det 0.997   unseen   910 det 0.992
+    PERSOON              seen   127 det 0.976   unseen   465 det 0.959
+    PERSOONAFKORTING     seen   406 det 0.993   unseen    23 det 0.826
+    ZIEKENHUIS           seen   225 det 0.969   unseen    40 det 0.800
+    DOCUMENTNUMMER       seen     0 det   -     unseen   252 det 1.000
+    DOCUMENTID           seen    21 det 1.000   unseen   224 det 1.000
+    RAPPORT_ID           seen     3 det 0.000   unseen   195 det 0.995
+    ACCREDATIE_NUMMER    seen   111 det 1.000   unseen     0 det   -  
+    TIJD                 seen    69 det 0.913   unseen    60 det 0.933
+    LEEFTIJD             seen    62 det 0.968   unseen    10 det 0.600
+    AGBNUMMER            seen     0 det   -     unseen    42 det 1.000
+    BIGNUMMER            seen     0 det   -     unseen    35 det 1.000
+    PHINUMMER            seen    16 det 0.938   unseen    19 det 1.000
+    TELEFOONNUMMER       seen     6 det 1.000   unseen    22 det 1.000
+    PLAATS               seen     2 det 0.500   unseen    11 det 0.909
+    STUDIE_NAAM          seen     5 det 1.000   unseen     3 det 1.000
+    PATIENTNUMMER        seen     0 det   -     unseen    11 det 0.909
+    URL                  seen     5 det 1.000   unseen     3 det 1.000
+    ADRES                seen     0 det   -     unseen    11 det 0.909
+    BSN                  seen     0 det   -     unseen     7 det 1.000
+    BEDRIJF              seen     0 det   -     unseen     2 det 0.500
+  external test
+    all                  seen   636 det 0.984   unseen  1182 det 0.986
+    DATUM                seen   282 det 0.989   unseen   525 det 0.989
+    PERSOON              seen   198 det 0.975   unseen   284 det 0.972
+    PERSOONAFKORTING     seen    59 det 1.000   unseen    18 det 1.000
+    ZIEKENHUIS           seen     4 det 1.000   unseen     8 det 1.000
+    RAPPORT_ID           seen     0 det   -     unseen   103 det 1.000
+    ACCREDATIE_NUMMER    seen     0 det   -     unseen   100 det 1.000
+    TIJD                 seen    17 det 1.000   unseen    41 det 0.951
+    LEEFTIJD             seen    73 det 0.986   unseen     5 det 1.000
+    BIGNUMMER            seen     0 det   -     unseen     3 det 1.000
+    PHINUMMER            seen     0 det   -     unseen     2 det 1.000
+    TELEFOONNUMMER       seen     1 det 1.000   unseen    20 det 1.000
+    PLAATS               seen     2 det 0.500   unseen     3 det 1.000
+    PATIENTNUMMER        seen     0 det   -     unseen    70 det 1.000

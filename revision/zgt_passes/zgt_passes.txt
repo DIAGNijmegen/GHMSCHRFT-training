@@ -1,0 +1,61 @@
+== Matching and checks
+  first_pass_reports: 1208
+  final_reports: 1197
+  matched_by_uid: 1196
+  only_first_pass: 12
+  only_final: 1
+  duplicate_uids_skipped: {'first': 0, 'final': 0}
+  zgt_test_cases_in_cases_file: 239
+  reports_with_identical_text: 1195
+  first_pass_spans_whose_text_differs_in_final: 0
+  test_reports_scored: 239
+  test_tokens_not_found_in_final_text: 0
+  sanity_final_spans_vs_case_gold_tags: {'gold_tokens_tagged': 2675}
+  reports_with_at_least_one_added_span: {'test': 0, 'test_docs': 239, 'train_val': 0, 'train_val_docs': 957}
+
+== Final (gold) spans by what the first pass had, all ZGT reports
+  tag                       total  exact  retag rebound  added  added%  removed
+  ALL                       13352  13350      0       2      0    0.0%        1
+  <DATUM>                    6183   6181      0       2      0    0.0%        1
+  <PERSOON>                  2295   2295      0       0      0    0.0%        0
+  <DOCUMENTNUMMER>           1241   1241      0       0      0    0.0%        0
+  <DOCUMENTID>               1217   1217      0       0      0    0.0%        0
+  <ZIEKENHUIS>                695    695      0       0      0    0.0%        0
+  <TIJD>                      472    472      0       0      0    0.0%        0
+  <LEEFTIJD>                  323    323      0       0      0    0.0%        0
+  <AGBNUMMER>                 285    285      0       0      0    0.0%        0
+  <BIGNUMMER>                 219    219      0       0      0    0.0%        0
+  <PHINUMMER>                 141    141      0       0      0    0.0%        0
+  <PLAATS>                     69     69      0       0      0    0.0%        0
+  <TELEFOONNUMMER>             59     59      0       0      0    0.0%        0
+  <PATIENTNUMMER>              43     43      0       0      0    0.0%        0
+  <STUDIE_NAAM>                35     35      0       0      0    0.0%        0
+  <BSN>                        27     27      0       0      0    0.0%        0
+  <ADRES>                      26     26      0       0      0    0.0%        0
+  <BEDRIJF>                    11     11      0       0      0    0.0%        0
+  <PERSOONAFKORTING>            3      3      0       0      0    0.0%        0
+  <URL>                         3      3      0       0      0    0.0%        0
+  <RAPPORT_ID>                  2      2      0       0      0    0.0%        0
+  <EMAIL>                       2      2      0       0      0    0.0%        0
+  <IBAN>                        1      1      0       0      0    0.0%        0
+
+== GHMSCHRFT token-coverage detection, ZGT test set
+  group       tag                       spans  detected  recall unaligned
+  first_pass  ALL                        2675      2619   0.979         0
+  first_pass  <DATUM>                    1264      1254   0.992         0
+  first_pass  <PERSOON>                   427       412   0.965         0
+  first_pass  <DOCUMENTNUMMER>            252       252   1.000         0
+  first_pass  <DOCUMENTID>                245       245   1.000         0
+  first_pass  <ZIEKENHUIS>                150       138   0.920         0
+  first_pass  <TIJD>                       96        87   0.906         0
+  first_pass  <LEEFTIJD>                   71        66   0.930         0
+  first_pass  <AGBNUMMER>                  42        42   1.000         0
+  first_pass  <BIGNUMMER>                  35        35   1.000         0
+  first_pass  <PHINUMMER>                  31        30   0.968         0
+  first_pass  <TELEFOONNUMMER>             14        14   1.000         0
+  first_pass  <PLAATS>                     13        11   0.846         0
+  first_pass  <PATIENTNUMMER>              11        10   0.909         0
+  first_pass  <STUDIE_NAAM>                 8         8   1.000         0
+  first_pass  <BSN>                         7         7   1.000         0
+  first_pass  <ADRES>                       7         7   1.000         0
+  first_pass  <BEDRIJF>                     2         1   0.500         0

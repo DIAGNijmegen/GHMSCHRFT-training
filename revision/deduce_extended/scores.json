@@ -1,0 +1,54 @@
+{
+ "internal": {
+  "default": {
+   "recall": 0.549,
+   "person": 0.442,
+   "hospital": 0.385,
+   "det_precision": 0.91,
+   "pure_fp": 279,
+   "pred": 3112
+  },
+  "names": {
+   "recall": 0.562,
+   "person": 0.482,
+   "hospital": 0.408,
+   "det_precision": 0.45,
+   "pure_fp": 3667,
+   "pred": 6669
+  },
+  "names+hospitals": {
+   "recall": 0.578,
+   "person": 0.482,
+   "hospital": 0.702,
+   "det_precision": 0.457,
+   "pure_fp": 3678,
+   "pred": 6779
+  }
+ },
+ "external": {
+  "default": {
+   "recall": 0.682,
+   "person": 0.703,
+   "hospital": 0.333,
+   "det_precision": 0.827,
+   "pure_fp": 240,
+   "pred": 1391
+  },
+  "names": {
+   "recall": 0.713,
+   "person": 0.785,
+   "hospital": 0.667,
+   "det_precision": 0.474,
+   "pure_fp": 1339,
+   "pred": 2548
+  },
+  "names+hospitals": {
+   "recall": 0.713,
+   "person": 0.785,
+   "hospital": 0.667,
+   "det_precision": 0.474,
+   "pure_fp": 1342,
+   "pred": 2551
+  }
+ }
+}

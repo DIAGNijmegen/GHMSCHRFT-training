@@ -1,0 +1,44 @@
+full_s3020_a100       PATIENTNUMMER     exact: 33; exact as BIGNUMMER: 22; exact as AGBNUMMER: 13; exact as PHINUMMER: 2
+full_s3020_a100       PERSOON           exact: 457; missed: 11; exact as ZIEKENHUIS: 10; boundary, labels PERSOON: 4
+full_s3020_a100       PERSOONAFKORTING  exact: 76; exact as PERSOON: 1
+
+full_s3021            PATIENTNUMMER     exact as BSN: 53; exact: 9; exact as PHINUMMER: 4; exact as BIGNUMMER: 2; exact as AGBNUMMER: 2
+full_s3021            PERSOON           exact: 460; missed: 11; exact as ZIEKENHUIS: 7; boundary, labels PERSOON: 4
+full_s3021            PERSOONAFKORTING  exact: 75; boundary, labels PERSOONAFKORTING: 1; exact as PERSOON: 1
+
+full_s3022            PATIENTNUMMER     exact: 60; exact as BIGNUMMER: 8; exact as AGBNUMMER: 2
+full_s3022            PERSOON           exact: 468; missed: 10; boundary, labels PERSOON: 3; exact as ZIEKENHUIS: 1
+full_s3022            PERSOONAFKORTING  exact: 74; missed: 2; exact as PERSOON: 1
+
+full_s3023            PATIENTNUMMER     exact as BSN: 39; exact: 19; exact as BIGNUMMER: 6; exact as PHINUMMER: 6
+full_s3023            PERSOON           exact: 459; missed: 12; exact as ZIEKENHUIS: 7; boundary, labels PERSOON: 4
+full_s3023            PERSOONAFKORTING  exact: 75; missed: 1; exact as PERSOON: 1
+
+full_s3024            PATIENTNUMMER     exact: 66; exact as BSN: 2; exact as BIGNUMMER: 2
+full_s3024            PERSOON           exact: 468; missed: 7; boundary, labels PERSOON: 4; exact as PERSOONAFKORTING: 1; exact as PLAATS: 1; exact as ZIEKENHUIS: 1
+full_s3024            PERSOONAFKORTING  exact: 69; boundary, labels PERSOONAFKORTING: 6; missed: 1; exact as PERSOON: 1
+
+no_hips_s3020         PATIENTNUMMER     exact as BIGNUMMER: 68; exact as PHINUMMER: 1; exact as AGBNUMMER: 1
+no_hips_s3020         PERSOON           exact: 431; boundary, labels PERSOON: 34; missed: 12; exact as ZIEKENHUIS: 5
+no_hips_s3020         PERSOONAFKORTING  exact: 76; boundary, labels PERSOONAFKORTING: 1
+
+no_hips_s3021         PATIENTNUMMER     exact as BSN: 59; exact as DOCUMENTNUMMER: 4; exact: 3; exact as PHINUMMER: 2; exact as AGBNUMMER: 1; boundary, labels BSN: 1
+no_hips_s3021         PERSOON           exact: 455; missed: 16; boundary, labels PERSOON: 6; exact as ZIEKENHUIS: 3; exact as PERSOONAFKORTING: 1; boundary, labels PERSOON/ZIEKENHUIS: 1
+no_hips_s3021         PERSOONAFKORTING  exact: 69; missed: 7; boundary, labels PERSOONAFKORTING: 1
+
+no_hips_s3022         PATIENTNUMMER     exact as AGBNUMMER: 51; exact as PHINUMMER: 9; exact: 6; exact as BIGNUMMER: 4
+no_hips_s3022         PERSOON           exact: 458; missed: 14; boundary, labels PERSOON: 5; exact as ZIEKENHUIS: 4; exact as PERSOONAFKORTING: 1
+no_hips_s3022         PERSOONAFKORTING  exact: 75; missed: 2
+
+no_synthetic_s3020    PATIENTNUMMER     exact: 49; exact as BIGNUMMER: 8; exact as BSN: 7; exact as PHINUMMER: 5; exact as AGBNUMMER: 1
+no_synthetic_s3020    PERSOON           exact: 464; exact as ZIEKENHUIS: 7; missed: 7; boundary, labels PERSOON: 4
+no_synthetic_s3020    PERSOONAFKORTING  exact: 71; missed: 3; exact as PERSOON: 2; boundary, labels PERSOONAFKORTING: 1
+
+no_synthetic_s3021    PATIENTNUMMER     exact: 64; exact as PHINUMMER: 2; exact as AGBNUMMER: 2; exact as BSN: 1; exact as BIGNUMMER: 1
+no_synthetic_s3021    PERSOON           exact: 462; missed: 9; exact as ZIEKENHUIS: 6; boundary, labels PERSOON: 4; exact as PERSOONAFKORTING: 1
+no_synthetic_s3021    PERSOONAFKORTING  exact: 66; boundary, labels PERSOONAFKORTING: 10; exact as PERSOON: 1
+
+no_synthetic_s3022    PATIENTNUMMER     exact: 34; exact as BIGNUMMER: 23; exact as AGBNUMMER: 13
+no_synthetic_s3022    PERSOON           exact: 469; missed: 6; boundary, labels PERSOON: 5; exact as ZIEKENHUIS: 2
+no_synthetic_s3022    PERSOONAFKORTING  exact: 72; boundary, labels PERSOONAFKORTING: 5
+

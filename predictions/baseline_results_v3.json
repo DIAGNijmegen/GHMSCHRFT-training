@@ -1,0 +1,894 @@
+{
+  "main": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 1021,
+        "detected": 992
+      },
+      "DATUM": {
+        "total": 2406,
+        "detected": 2394
+      },
+      "LEEFTIJD": {
+        "total": 72,
+        "detected": 66
+      },
+      "TELEFOONNUMMER": {
+        "total": 28,
+        "detected": 28
+      },
+      "LOCATIE": {
+        "total": 24,
+        "detected": 21
+      },
+      "ZIEKENHUIS": {
+        "total": 265,
+        "detected": 250
+      },
+      "ID": {
+        "total": 936,
+        "detected": 930
+      },
+      "overall": {
+        "total": 4752,
+        "detected": 4681
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 1021,
+        "detected": 451
+      },
+      "DATUM": {
+        "total": 2406,
+        "detected": 1619
+      },
+      "LEEFTIJD": {
+        "total": 72,
+        "detected": 65
+      },
+      "TELEFOONNUMMER": {
+        "total": 28,
+        "detected": 11
+      },
+      "LOCATIE": {
+        "total": 24,
+        "detected": 12
+      },
+      "ZIEKENHUIS": {
+        "total": 265,
+        "detected": 102
+      },
+      "ID": {
+        "total": 936,
+        "detected": 350
+      },
+      "overall": {
+        "total": 4752,
+        "detected": 2610
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 1021,
+        "detected": 253
+      },
+      "DATUM": {
+        "total": 2406,
+        "detected": 1389
+      },
+      "LEEFTIJD": {
+        "total": 72,
+        "detected": 2
+      },
+      "TELEFOONNUMMER": {
+        "total": 28,
+        "detected": 9
+      },
+      "LOCATIE": {
+        "total": 24,
+        "detected": 6
+      },
+      "ZIEKENHUIS": {
+        "total": 265,
+        "detected": 48
+      },
+      "ID": {
+        "total": 936,
+        "detected": 129
+      },
+      "overall": {
+        "total": 4752,
+        "detected": 1836
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 1021,
+        "detected": 293
+      },
+      "DATUM": {
+        "total": 2406,
+        "detected": 950
+      },
+      "LEEFTIJD": {
+        "total": 72,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 28,
+        "detected": 19
+      },
+      "LOCATIE": {
+        "total": 24,
+        "detected": 6
+      },
+      "ZIEKENHUIS": {
+        "total": 265,
+        "detected": 10
+      },
+      "ID": {
+        "total": 936,
+        "detected": 338
+      },
+      "overall": {
+        "total": 4752,
+        "detected": 1616
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 1021,
+        "detected": 504
+      },
+      "DATUM": {
+        "total": 2406,
+        "detected": 2303
+      },
+      "LEEFTIJD": {
+        "total": 72,
+        "detected": 62
+      },
+      "TELEFOONNUMMER": {
+        "total": 28,
+        "detected": 22
+      },
+      "LOCATIE": {
+        "total": 24,
+        "detected": 10
+      },
+      "ZIEKENHUIS": {
+        "total": 265,
+        "detected": 158
+      },
+      "ID": {
+        "total": 936,
+        "detected": 696
+      },
+      "overall": {
+        "total": 4752,
+        "detected": 3755
+      }
+    }
+  },
+  "zgt": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 427,
+        "detected": 412
+      },
+      "DATUM": {
+        "total": 1264,
+        "detected": 1254
+      },
+      "LEEFTIJD": {
+        "total": 71,
+        "detected": 66
+      },
+      "TELEFOONNUMMER": {
+        "total": 14,
+        "detected": 14
+      },
+      "LOCATIE": {
+        "total": 20,
+        "detected": 18
+      },
+      "ZIEKENHUIS": {
+        "total": 150,
+        "detected": 138
+      },
+      "ID": {
+        "total": 623,
+        "detected": 621
+      },
+      "overall": {
+        "total": 2569,
+        "detected": 2523
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 427,
+        "detected": 301
+      },
+      "DATUM": {
+        "total": 1264,
+        "detected": 615
+      },
+      "LEEFTIJD": {
+        "total": 71,
+        "detected": 65
+      },
+      "TELEFOONNUMMER": {
+        "total": 14,
+        "detected": 7
+      },
+      "LOCATIE": {
+        "total": 20,
+        "detected": 11
+      },
+      "ZIEKENHUIS": {
+        "total": 150,
+        "detected": 51
+      },
+      "ID": {
+        "total": 623,
+        "detected": 350
+      },
+      "overall": {
+        "total": 2569,
+        "detected": 1400
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 427,
+        "detected": 101
+      },
+      "DATUM": {
+        "total": 1264,
+        "detected": 489
+      },
+      "LEEFTIJD": {
+        "total": 71,
+        "detected": 2
+      },
+      "TELEFOONNUMMER": {
+        "total": 14,
+        "detected": 1
+      },
+      "LOCATIE": {
+        "total": 20,
+        "detected": 6
+      },
+      "ZIEKENHUIS": {
+        "total": 150,
+        "detected": 22
+      },
+      "ID": {
+        "total": 623,
+        "detected": 43
+      },
+      "overall": {
+        "total": 2569,
+        "detected": 664
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 427,
+        "detected": 188
+      },
+      "DATUM": {
+        "total": 1264,
+        "detected": 391
+      },
+      "LEEFTIJD": {
+        "total": 71,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 14,
+        "detected": 12
+      },
+      "LOCATIE": {
+        "total": 20,
+        "detected": 6
+      },
+      "ZIEKENHUIS": {
+        "total": 150,
+        "detected": 7
+      },
+      "ID": {
+        "total": 623,
+        "detected": 320
+      },
+      "overall": {
+        "total": 2569,
+        "detected": 924
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 427,
+        "detected": 297
+      },
+      "DATUM": {
+        "total": 1264,
+        "detected": 1204
+      },
+      "LEEFTIJD": {
+        "total": 71,
+        "detected": 61
+      },
+      "TELEFOONNUMMER": {
+        "total": 14,
+        "detected": 13
+      },
+      "LOCATIE": {
+        "total": 20,
+        "detected": 10
+      },
+      "ZIEKENHUIS": {
+        "total": 150,
+        "detected": 94
+      },
+      "ID": {
+        "total": 623,
+        "detected": 585
+      },
+      "overall": {
+        "total": 2569,
+        "detected": 2264
+      }
+    }
+  },
+  "rumc_radiology": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 39,
+        "detected": 37
+      },
+      "DATUM": {
+        "total": 201,
+        "detected": 201
+      },
+      "TELEFOONNUMMER": {
+        "total": 8,
+        "detected": 8
+      },
+      "LOCATIE": {
+        "total": 4,
+        "detected": 3
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 4
+      },
+      "overall": {
+        "total": 256,
+        "detected": 253
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 39,
+        "detected": 32
+      },
+      "DATUM": {
+        "total": 201,
+        "detected": 150
+      },
+      "TELEFOONNUMMER": {
+        "total": 8,
+        "detected": 3
+      },
+      "LOCATIE": {
+        "total": 4,
+        "detected": 1
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 0
+      },
+      "overall": {
+        "total": 256,
+        "detected": 186
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 39,
+        "detected": 26
+      },
+      "DATUM": {
+        "total": 201,
+        "detected": 191
+      },
+      "TELEFOONNUMMER": {
+        "total": 8,
+        "detected": 5
+      },
+      "LOCATIE": {
+        "total": 4,
+        "detected": 0
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 0
+      },
+      "overall": {
+        "total": 256,
+        "detected": 222
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 39,
+        "detected": 22
+      },
+      "DATUM": {
+        "total": 201,
+        "detected": 132
+      },
+      "TELEFOONNUMMER": {
+        "total": 8,
+        "detected": 3
+      },
+      "LOCATIE": {
+        "total": 4,
+        "detected": 0
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 2
+      },
+      "overall": {
+        "total": 256,
+        "detected": 159
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 39,
+        "detected": 30
+      },
+      "DATUM": {
+        "total": 201,
+        "detected": 187
+      },
+      "TELEFOONNUMMER": {
+        "total": 8,
+        "detected": 5
+      },
+      "LOCATIE": {
+        "total": 4,
+        "detected": 0
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 3
+      },
+      "overall": {
+        "total": 256,
+        "detected": 225
+      }
+    }
+  },
+  "rumc_radiology_old": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 29,
+        "detected": 26
+      },
+      "DATUM": {
+        "total": 370,
+        "detected": 368
+      },
+      "LEEFTIJD": {
+        "total": 1,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 6,
+        "detected": 6
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 2
+      },
+      "overall": {
+        "total": 410,
+        "detected": 402
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 29,
+        "detected": 17
+      },
+      "DATUM": {
+        "total": 370,
+        "detected": 298
+      },
+      "LEEFTIJD": {
+        "total": 1,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 6,
+        "detected": 1
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 2
+      },
+      "overall": {
+        "total": 410,
+        "detected": 318
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 29,
+        "detected": 27
+      },
+      "DATUM": {
+        "total": 370,
+        "detected": 360
+      },
+      "LEEFTIJD": {
+        "total": 1,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 6,
+        "detected": 3
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 1
+      },
+      "overall": {
+        "total": 410,
+        "detected": 391
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 29,
+        "detected": 13
+      },
+      "DATUM": {
+        "total": 370,
+        "detected": 227
+      },
+      "LEEFTIJD": {
+        "total": 1,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 6,
+        "detected": 4
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 0
+      },
+      "overall": {
+        "total": 410,
+        "detected": 244
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 29,
+        "detected": 15
+      },
+      "DATUM": {
+        "total": 370,
+        "detected": 356
+      },
+      "LEEFTIJD": {
+        "total": 1,
+        "detected": 1
+      },
+      "TELEFOONNUMMER": {
+        "total": 6,
+        "detected": 4
+      },
+      "ZIEKENHUIS": {
+        "total": 4,
+        "detected": 2
+      },
+      "overall": {
+        "total": 410,
+        "detected": 378
+      }
+    }
+  },
+  "rumc_pathology": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 526,
+        "detected": 517
+      },
+      "DATUM": {
+        "total": 571,
+        "detected": 571
+      },
+      "ZIEKENHUIS": {
+        "total": 107,
+        "detected": 106
+      },
+      "ID": {
+        "total": 313,
+        "detected": 309
+      },
+      "overall": {
+        "total": 1517,
+        "detected": 1503
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 526,
+        "detected": 101
+      },
+      "DATUM": {
+        "total": 571,
+        "detected": 556
+      },
+      "ZIEKENHUIS": {
+        "total": 107,
+        "detected": 49
+      },
+      "ID": {
+        "total": 313,
+        "detected": 0
+      },
+      "overall": {
+        "total": 1517,
+        "detected": 706
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 526,
+        "detected": 99
+      },
+      "DATUM": {
+        "total": 571,
+        "detected": 349
+      },
+      "ZIEKENHUIS": {
+        "total": 107,
+        "detected": 25
+      },
+      "ID": {
+        "total": 313,
+        "detected": 86
+      },
+      "overall": {
+        "total": 1517,
+        "detected": 559
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 526,
+        "detected": 70
+      },
+      "DATUM": {
+        "total": 571,
+        "detected": 200
+      },
+      "ZIEKENHUIS": {
+        "total": 107,
+        "detected": 1
+      },
+      "ID": {
+        "total": 313,
+        "detected": 18
+      },
+      "overall": {
+        "total": 1517,
+        "detected": 289
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 526,
+        "detected": 162
+      },
+      "DATUM": {
+        "total": 571,
+        "detected": 556
+      },
+      "ZIEKENHUIS": {
+        "total": 107,
+        "detected": 59
+      },
+      "ID": {
+        "total": 313,
+        "detected": 111
+      },
+      "overall": {
+        "total": 1517,
+        "detected": 888
+      }
+    }
+  },
+  "jbz": {
+    "GHMSCHRFT": {
+      "PERSOON": {
+        "total": 559,
+        "detected": 546
+      },
+      "DATUM": {
+        "total": 807,
+        "detected": 798
+      },
+      "LEEFTIJD": {
+        "total": 78,
+        "detected": 77
+      },
+      "TELEFOONNUMMER": {
+        "total": 21,
+        "detected": 21
+      },
+      "LOCATIE": {
+        "total": 5,
+        "detected": 4
+      },
+      "ZIEKENHUIS": {
+        "total": 12,
+        "detected": 12
+      },
+      "ID": {
+        "total": 175,
+        "detected": 175
+      },
+      "overall": {
+        "total": 1657,
+        "detected": 1633
+      }
+    },
+    "deduce": {
+      "PERSOON": {
+        "total": 559,
+        "detected": 393
+      },
+      "DATUM": {
+        "total": 807,
+        "detected": 575
+      },
+      "LEEFTIJD": {
+        "total": 78,
+        "detected": 74
+      },
+      "TELEFOONNUMMER": {
+        "total": 21,
+        "detected": 9
+      },
+      "LOCATIE": {
+        "total": 5,
+        "detected": 2
+      },
+      "ZIEKENHUIS": {
+        "total": 12,
+        "detected": 4
+      },
+      "ID": {
+        "total": 175,
+        "detected": 73
+      },
+      "overall": {
+        "total": 1657,
+        "detected": 1130
+      }
+    },
+    "rra": {
+      "PERSOON": {
+        "total": 559,
+        "detected": 64
+      },
+      "DATUM": {
+        "total": 807,
+        "detected": 351
+      },
+      "LEEFTIJD": {
+        "total": 78,
+        "detected": 3
+      },
+      "TELEFOONNUMMER": {
+        "total": 21,
+        "detected": 0
+      },
+      "LOCATIE": {
+        "total": 5,
+        "detected": 3
+      },
+      "ZIEKENHUIS": {
+        "total": 12,
+        "detected": 0
+      },
+      "ID": {
+        "total": 175,
+        "detected": 67
+      },
+      "overall": {
+        "total": 1657,
+        "detected": 488
+      }
+    },
+    "privacy_filter": {
+      "PERSOON": {
+        "total": 559,
+        "detected": 259
+      },
+      "DATUM": {
+        "total": 807,
+        "detected": 500
+      },
+      "LEEFTIJD": {
+        "total": 78,
+        "detected": 0
+      },
+      "TELEFOONNUMMER": {
+        "total": 21,
+        "detected": 1
+      },
+      "LOCATIE": {
+        "total": 5,
+        "detected": 0
+      },
+      "ZIEKENHUIS": {
+        "total": 12,
+        "detected": 0
+      },
+      "ID": {
+        "total": 175,
+        "detected": 66
+      },
+      "overall": {
+        "total": 1657,
+        "detected": 826
+      }
+    },
+    "deidentify": {
+      "PERSOON": {
+        "total": 559,
+        "detected": 396
+      },
+      "DATUM": {
+        "total": 807,
+        "detected": 797
+      },
+      "LEEFTIJD": {
+        "total": 78,
+        "detected": 64
+      },
+      "TELEFOONNUMMER": {
+        "total": 21,
+        "detected": 21
+      },
+      "LOCATIE": {
+        "total": 5,
+        "detected": 5
+      },
+      "ZIEKENHUIS": {
+        "total": 12,
+        "detected": 6
+      },
+      "ID": {
+        "total": 175,
+        "detected": 174
+      },
+      "overall": {
+        "total": 1657,
+        "detected": 1463
+      }
+    }
+  }
+}

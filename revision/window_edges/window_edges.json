@@ -1,0 +1,71 @@
+{
+ "internal test": {
+  "reports": 980,
+  "multi_window_reports": 319,
+  "single": {
+   "n": 1623,
+   "det": 1606
+  },
+  "multi": {
+   "start": {
+    ">= 128": {
+     "n": 3265,
+     "det": 3200
+    },
+    "64-127": {
+     "n": 11,
+     "det": 11
+    },
+    "< 32": {},
+    "32-63": {},
+    "split by every window": {}
+   },
+   "end": {
+    ">= 128": {
+     "n": 3264,
+     "det": 3199
+    },
+    "64-127": {
+     "n": 12,
+     "det": 12
+    },
+    "< 32": {},
+    "32-63": {},
+    "split by every window": {}
+   }
+  }
+ },
+ "external test": {
+  "reports": 340,
+  "multi_window_reports": 116,
+  "single": {
+   "n": 681,
+   "det": 672
+  },
+  "multi": {
+   "start": {
+    ">= 128": {
+     "n": 1136,
+     "det": 1119
+    },
+    "64-127": {
+     "n": 1,
+     "det": 1
+    },
+    "< 32": {},
+    "32-63": {},
+    "split by every window": {}
+   },
+   "end": {
+    ">= 128": {
+     "n": 1137,
+     "det": 1120
+    },
+    "< 32": {},
+    "32-63": {},
+    "64-127": {},
+    "split by every window": {}
+   }
+  }
+ }
+}

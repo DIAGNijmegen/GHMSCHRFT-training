@@ -1,0 +1,8 @@
+1320 reports, 6772 surrogates, 92 residual PHI spans (74 containing letters)
+  name list: every occurrence                    flags  13379  residual   18  surrogate  1277  other  12084  precision 0.0013  residual spans found 18/92
+  name list: repeated within report              flags   6459  residual    8  surrogate   127  other   6324  precision 0.0012  residual spans found 8/92
+  capitalized word: every occurrence             flags  39586  residual   30  surrogate  1673  other  37883  precision 0.0008  residual spans found 28/92
+  capitalized word: repeated within report       flags  12961  residual    8  surrogate   154  other  12799  precision 0.0006  residual spans found 8/92
+  date: every occurrence                         flags   1518  residual    1  surrogate  1491  other     26  precision 0.0007  residual spans found 1/92
+  date: repeated within report                   flags      6  residual    0  surrogate     0  other      6  precision 0.0  residual spans found 0/92
+  name list: in 5 or more reports                flags  11141  residual    0  surrogate    92  other  11049  precision 0.0  residual spans found 0/92

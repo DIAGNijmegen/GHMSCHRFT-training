@@ -1,0 +1,85 @@
+{
+  "info": {
+    "reports": 30,
+    "pretags_exact_text": 13,
+    "pretags_mapped_by_similarity": 17
+  },
+  "agreement": {
+    "char_kappa_phi_vs_nonphi": 0.927,
+    "span_exact_f1_with_tag": 0.8914,
+    "span_exact_f1_boundaries_only": 0.8969
+  },
+  "by_type": {
+    "SEH": {
+      "new_spans": 46,
+      "gold_spans": 55,
+      "new_only": 0,
+      "gold_only": 9,
+      "new_not_in_pretags": 0
+    },
+    "pathology": {
+      "new_spans": 121,
+      "gold_spans": 133,
+      "new_only": 6,
+      "gold_only": 18,
+      "new_not_in_pretags": 6
+    },
+    "radiology": {
+      "new_spans": 2,
+      "gold_spans": 2,
+      "new_only": 0,
+      "gold_only": 0,
+      "new_not_in_pretags": 0
+    }
+  },
+  "by_tag": {
+    "<PERSOON>": {
+      "gold_only": 5
+    },
+    "<DATUM>": {
+      "new_only": 6,
+      "gold_only": 4
+    },
+    "<PERSOONAFKORTING>": {
+      "gold_only": 12
+    },
+    "<ZIEKENHUIS>": {
+      "gold_only": 4
+    },
+    "<TIJD>": {
+      "gold_only": 1
+    },
+    "<PLAATS>": {
+      "gold_only": 1
+    }
+  },
+  "gold_miss_rate": {
+    "new_only": 6,
+    "new_spans": 169,
+    "rate": 0.03550295857988166,
+    "binomial_95": [
+      0.013138432043190583,
+      0.07567040443330894
+    ],
+    "report_bootstrap_95": [
+      0.010638297872340425,
+      0.06280193236714976
+    ]
+  },
+  "ghmschrft_detection": {
+    "vs_reannotation": {
+      "detected": 163,
+      "missed": 6
+    },
+    "vs_gold": {
+      "detected": 189,
+      "missed": 1
+    },
+    "new_only": {
+      "missed": 6
+    },
+    "new_not_in_pretags": {
+      "missed": 6
+    }
+  }
+}

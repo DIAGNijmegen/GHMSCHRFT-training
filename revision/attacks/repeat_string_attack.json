@@ -1,0 +1,58 @@
+{
+ "name list: every occurrence": {
+  "flags": 13379,
+  "residual": 18,
+  "surrogate": 1277,
+  "other": 12084,
+  "precision": 0.0013,
+  "spans_found": 18
+ },
+ "name list: repeated within report": {
+  "flags": 6459,
+  "residual": 8,
+  "surrogate": 127,
+  "other": 6324,
+  "precision": 0.0012,
+  "spans_found": 8
+ },
+ "capitalized word: every occurrence": {
+  "flags": 39586,
+  "residual": 30,
+  "surrogate": 1673,
+  "other": 37883,
+  "precision": 0.0008,
+  "spans_found": 28
+ },
+ "capitalized word: repeated within report": {
+  "flags": 12961,
+  "residual": 8,
+  "surrogate": 154,
+  "other": 12799,
+  "precision": 0.0006,
+  "spans_found": 8
+ },
+ "date: every occurrence": {
+  "flags": 1518,
+  "residual": 1,
+  "surrogate": 1491,
+  "other": 26,
+  "precision": 0.0007,
+  "spans_found": 1
+ },
+ "date: repeated within report": {
+  "flags": 6,
+  "residual": 0,
+  "surrogate": 0,
+  "other": 6,
+  "precision": 0.0,
+  "spans_found": 0
+ },
+ "name list: in 5 or more reports": {
+  "flags": 11141,
+  "residual": 0,
+  "surrogate": 92,
+  "other": 11049,
+  "precision": 0.0,
+  "spans_found": 0
+ }
+}

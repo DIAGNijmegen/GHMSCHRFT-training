@@ -1,0 +1,713 @@
+{
+ "part1": {
+  "reports": {
+   "train orig": 3153,
+   "train HIPS": 3153,
+   "train synth": 50,
+   "val orig": 788,
+   "val HIPS": 788,
+   "internal test": 980,
+   "external test": 340
+  },
+  "counts": {
+   "train orig": {
+    "DATUM": 7579,
+    "PERSOON": 1957,
+    "PERSOONAFKORTING": 1432,
+    "DOCUMENTID": 780,
+    "DOCUMENTNUMMER": 791,
+    "ZIEKENHUIS": 832,
+    "RAPPORT_ID": 507,
+    "LEEFTIJD": 227,
+    "BIGNUMMER": 148,
+    "AGBNUMMER": 196,
+    "ACCREDATIE_NUMMER": 406,
+    "URL": 21,
+    "TIJD": 388,
+    "TELEFOONNUMMER": 58,
+    "PLAATS": 47,
+    "BSN": 16,
+    "PHINUMMER": 99,
+    "PATIENTNUMMER": 26,
+    "ADRES": 16,
+    "STUDIE_NAAM": 32,
+    "BEDRIJF": 3,
+    "EMAIL": 1,
+    "IBAN": 1
+   },
+   "train HIPS": {
+    "DOCUMENTID": 780,
+    "DOCUMENTNUMMER": 791,
+    "DATUM": 7579,
+    "TIJD": 388,
+    "PERSOON": 1957,
+    "ZIEKENHUIS": 832,
+    "PERSOONAFKORTING": 1432,
+    "BIGNUMMER": 148,
+    "AGBNUMMER": 196,
+    "ACCREDATIE_NUMMER": 406,
+    "RAPPORT_ID": 507,
+    "PLAATS": 47,
+    "LEEFTIJD": 227,
+    "PATIENTNUMMER": 26,
+    "BSN": 16,
+    "ADRES": 16,
+    "TELEFOONNUMMER": 58,
+    "STUDIE_NAAM": 32,
+    "PHINUMMER": 99,
+    "URL": 21,
+    "EMAIL": 1,
+    "BEDRIJF": 3,
+    "IBAN": 1
+   },
+   "train synth": {
+    "DATUM": 120,
+    "PERSOON": 65,
+    "ADRES": 57,
+    "BEDRIJF": 72,
+    "BSN": 51,
+    "ZIEKENHUIS": 96,
+    "URL": 72,
+    "STUDIE_NAAM": 64,
+    "IBAN": 56,
+    "LEEFTIJD": 10,
+    "TIJD": 3,
+    "PHINUMMER": 1
+   },
+   "val orig": {
+    "DOCUMENTID": 194,
+    "DOCUMENTNUMMER": 199,
+    "DATUM": 1804,
+    "TIJD": 98,
+    "LEEFTIJD": 58,
+    "PERSOONAFKORTING": 376,
+    "PERSOON": 511,
+    "ZIEKENHUIS": 185,
+    "RAPPORT_ID": 179,
+    "URL": 6,
+    "ACCREDATIE_NUMMER": 86,
+    "TELEFOONNUMMER": 14,
+    "BIGNUMMER": 36,
+    "AGBNUMMER": 47,
+    "STUDIE_NAAM": 6,
+    "PATIENTNUMMER": 6,
+    "BSN": 4,
+    "BEDRIJF": 6,
+    "PHINUMMER": 24,
+    "ADRES": 3,
+    "PLAATS": 9,
+    "EMAIL": 1
+   },
+   "val HIPS": {
+    "DATUM": 1804,
+    "PERSOONAFKORTING": 376,
+    "DOCUMENTID": 194,
+    "DOCUMENTNUMMER": 199,
+    "PERSOON": 511,
+    "ZIEKENHUIS": 185,
+    "LEEFTIJD": 58,
+    "TIJD": 98,
+    "BIGNUMMER": 36,
+    "AGBNUMMER": 47,
+    "RAPPORT_ID": 179,
+    "TELEFOONNUMMER": 14,
+    "PHINUMMER": 24,
+    "ACCREDATIE_NUMMER": 86,
+    "PATIENTNUMMER": 6,
+    "BSN": 4,
+    "ADRES": 3,
+    "PLAATS": 9,
+    "STUDIE_NAAM": 6,
+    "BEDRIJF": 6,
+    "URL": 6,
+    "EMAIL": 1
+   },
+   "internal test": {
+    "DOCUMENTID": 245,
+    "DOCUMENTNUMMER": 252,
+    "DATUM": 2406,
+    "STUDIE_NAAM": 8,
+    "ZIEKENHUIS": 265,
+    "TIJD": 129,
+    "PERSOON": 592,
+    "PHINUMMER": 35,
+    "PERSOONAFKORTING": 429,
+    "RAPPORT_ID": 198,
+    "PLAATS": 13,
+    "LEEFTIJD": 72,
+    "ADRES": 11,
+    "TELEFOONNUMMER": 28,
+    "URL": 8,
+    "BEDRIJF": 2,
+    "ACCREDATIE_NUMMER": 111,
+    "PATIENTNUMMER": 11,
+    "BIGNUMMER": 35,
+    "AGBNUMMER": 42,
+    "BSN": 7
+   },
+   "external test": {
+    "TIJD": 58,
+    "PERSOON": 482,
+    "LEEFTIJD": 78,
+    "DATUM": 807,
+    "PERSOONAFKORTING": 77,
+    "RAPPORT_ID": 103,
+    "ACCREDATIE_NUMMER": 100,
+    "PATIENTNUMMER": 70,
+    "BIGNUMMER": 3,
+    "TELEFOONNUMMER": 21,
+    "PHINUMMER": 2,
+    "ZIEKENHUIS": 12,
+    "PLAATS": 5
+   }
+  }
+ },
+ "part2": {
+  "internal test": {
+   "exact": 1,
+   "median": 0.03125,
+   "bins": {
+    ">= 0.9": {
+     "reports": 3,
+     "spans": 0,
+     "f1": 0,
+     "det_recall": null
+    },
+    "0.7-0.9": {
+     "reports": 5,
+     "spans": 26,
+     "f1": 0.9434,
+     "det_recall": 0.9615
+    },
+    "0.5-0.7": {
+     "reports": 4,
+     "spans": 10,
+     "f1": 0.8571,
+     "det_recall": 0.9
+    },
+    "0.3-0.5": {
+     "reports": 20,
+     "spans": 81,
+     "f1": 0.9689,
+     "det_recall": 0.9753
+    },
+    "< 0.3": {
+     "reports": 948,
+     "spans": 4782,
+     "f1": 0.9422,
+     "det_recall": 0.9837
+    }
+   }
+  },
+  "external test": {
+   "exact": 0,
+   "median": 0.01171875,
+   "bins": {
+    ">= 0.9": {
+     "reports": 0
+    },
+    "0.7-0.9": {
+     "reports": 0
+    },
+    "0.5-0.7": {
+     "reports": 0
+    },
+    "0.3-0.5": {
+     "reports": 0
+    },
+    "< 0.3": {
+     "reports": 340,
+     "spans": 1818,
+     "f1": 0.9503,
+     "det_recall": 0.9857
+    }
+   }
+  }
+ },
+ "part3": {
+  "internal test": {
+   "all": {
+    "seen": {
+     "n": 2554,
+     "det": 2523
+    },
+    "unseen": {
+     "n": 2345,
+     "det": 2294
+    }
+   },
+   "DATUM": {
+    "seen": {
+     "n": 1496,
+     "det": 1491
+    },
+    "unseen": {
+     "n": 910,
+     "det": 903
+    }
+   },
+   "PERSOON": {
+    "seen": {
+     "n": 127,
+     "det": 124
+    },
+    "unseen": {
+     "n": 465,
+     "det": 446
+    }
+   },
+   "PERSOONAFKORTING": {
+    "seen": {
+     "n": 406,
+     "det": 403
+    },
+    "unseen": {
+     "n": 23,
+     "det": 19
+    }
+   },
+   "ZIEKENHUIS": {
+    "seen": {
+     "n": 225,
+     "det": 218
+    },
+    "unseen": {
+     "n": 40,
+     "det": 32
+    }
+   },
+   "DOCUMENTNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 252,
+     "det": 252
+    }
+   },
+   "DOCUMENTID": {
+    "seen": {
+     "n": 21,
+     "det": 21
+    },
+    "unseen": {
+     "n": 224,
+     "det": 224
+    }
+   },
+   "RAPPORT_ID": {
+    "seen": {
+     "n": 3,
+     "det": 0
+    },
+    "unseen": {
+     "n": 195,
+     "det": 194
+    }
+   },
+   "ACCREDATIE_NUMMER": {
+    "seen": {
+     "n": 111,
+     "det": 111
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "TIJD": {
+    "seen": {
+     "n": 69,
+     "det": 63
+    },
+    "unseen": {
+     "n": 60,
+     "det": 56
+    }
+   },
+   "LEEFTIJD": {
+    "seen": {
+     "n": 62,
+     "det": 60
+    },
+    "unseen": {
+     "n": 10,
+     "det": 6
+    }
+   },
+   "AGBNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 42,
+     "det": 42
+    }
+   },
+   "BIGNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 35,
+     "det": 35
+    }
+   },
+   "PHINUMMER": {
+    "seen": {
+     "n": 16,
+     "det": 15
+    },
+    "unseen": {
+     "n": 19,
+     "det": 19
+    }
+   },
+   "TELEFOONNUMMER": {
+    "seen": {
+     "n": 6,
+     "det": 6
+    },
+    "unseen": {
+     "n": 22,
+     "det": 22
+    }
+   },
+   "PLAATS": {
+    "seen": {
+     "n": 2,
+     "det": 1
+    },
+    "unseen": {
+     "n": 11,
+     "det": 10
+    }
+   },
+   "STUDIE_NAAM": {
+    "seen": {
+     "n": 5,
+     "det": 5
+    },
+    "unseen": {
+     "n": 3,
+     "det": 3
+    }
+   },
+   "PATIENTNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 11,
+     "det": 10
+    }
+   },
+   "URL": {
+    "seen": {
+     "n": 5,
+     "det": 5
+    },
+    "unseen": {
+     "n": 3,
+     "det": 3
+    }
+   },
+   "ADRES": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 11,
+     "det": 10
+    }
+   },
+   "BSN": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 7,
+     "det": 7
+    }
+   },
+   "BEDRIJF": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 2,
+     "det": 1
+    }
+   },
+   "EMAIL": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "IBAN": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   }
+  },
+  "external test": {
+   "all": {
+    "seen": {
+     "n": 636,
+     "det": 626
+    },
+    "unseen": {
+     "n": 1182,
+     "det": 1166
+    }
+   },
+   "DATUM": {
+    "seen": {
+     "n": 282,
+     "det": 279
+    },
+    "unseen": {
+     "n": 525,
+     "det": 519
+    }
+   },
+   "PERSOON": {
+    "seen": {
+     "n": 198,
+     "det": 193
+    },
+    "unseen": {
+     "n": 284,
+     "det": 276
+    }
+   },
+   "PERSOONAFKORTING": {
+    "seen": {
+     "n": 59,
+     "det": 59
+    },
+    "unseen": {
+     "n": 18,
+     "det": 18
+    }
+   },
+   "ZIEKENHUIS": {
+    "seen": {
+     "n": 4,
+     "det": 4
+    },
+    "unseen": {
+     "n": 8,
+     "det": 8
+    }
+   },
+   "DOCUMENTNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "DOCUMENTID": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "RAPPORT_ID": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 103,
+     "det": 103
+    }
+   },
+   "ACCREDATIE_NUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 100,
+     "det": 100
+    }
+   },
+   "TIJD": {
+    "seen": {
+     "n": 17,
+     "det": 17
+    },
+    "unseen": {
+     "n": 41,
+     "det": 39
+    }
+   },
+   "LEEFTIJD": {
+    "seen": {
+     "n": 73,
+     "det": 72
+    },
+    "unseen": {
+     "n": 5,
+     "det": 5
+    }
+   },
+   "AGBNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "BIGNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 3,
+     "det": 3
+    }
+   },
+   "PHINUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 2,
+     "det": 2
+    }
+   },
+   "TELEFOONNUMMER": {
+    "seen": {
+     "n": 1,
+     "det": 1
+    },
+    "unseen": {
+     "n": 20,
+     "det": 20
+    }
+   },
+   "PLAATS": {
+    "seen": {
+     "n": 2,
+     "det": 1
+    },
+    "unseen": {
+     "n": 3,
+     "det": 3
+    }
+   },
+   "STUDIE_NAAM": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "PATIENTNUMMER": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 70,
+     "det": 70
+    }
+   },
+   "URL": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "ADRES": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "BSN": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "BEDRIJF": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "EMAIL": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   },
+   "IBAN": {
+    "seen": {
+     "n": 0,
+     "det": 0
+    },
+    "unseen": {
+     "n": 0,
+     "det": 0
+    }
+   }
+  }
+ }
+}

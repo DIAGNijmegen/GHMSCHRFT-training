@@ -264,14 +264,28 @@ Edit `$dst` in the script to set the local destination directory.
 Run inference via the Docker container, then evaluate with merging and per-dataset
 breakdown. See the inline docstrings of each script for full usage.
 
-### 7a — Run inference (Docker)
+### 7a — Predictions
+
+The training job writes the predictions for the internal test set itself, to
+`.../GHMSCHRFT-v1/model/Task302_anonymisation_ner_aug-fold0/nlp-predictions-dataset.json`.
+
+For the external (JBZ) test set, run the released pipeline on the original
+reports. Build the image from the pipeline repository
+(https://github.com/DIAGNijmegen/GHMSCHRFT); the build downloads the released
+weights from Hugging Face. There is no prebuilt image on Docker Hub.
 
 ```powershell
+git clone https://github.com/DIAGNijmegen/GHMSCHRFT
+cd GHMSCHRFT
+docker build -t ghmschrft .
 docker run --rm --gpus all `
-    -v <path/to/GHMSCHRFT-v1/algorithm-input>:/input/algorithm-input:ro `
-    -v <path/to/GHMSCHRFT-v1/model>:/output `
-    lmmasters/ghmschrft-inference:latest
+    -v <folder with docker_input.jsonl>:/input:ro `
+    -v <output folder>:/output `
+    ghmschrft python process.py --input /input/docker_input.jsonl --output /output/
 ```
+
+`evaluation/compare_docker_runs.py` checks a pipeline run against the
+predictions in `predictions/cases_GHMSCHRFT-v1.json` (counts only).
 
 ### 7b — Postprocess predictions and evaluate
 
@@ -305,6 +319,27 @@ python evaluation/plots/plot_results.py --results predictions/baseline_results.j
 ```
 
 ---
+
+## Step 8 — Revision analyses (CMPB)
+
+Analyses added for the CMPB revision. Each script's docstring gives its exact
+command. Outputs under `revision/` hold counts and metrics only. Anything that
+contains report text (review sheets, span lists) is written to `local_review/`,
+which is gitignored.
+
+| Analysis | Scripts | Output |
+|---|---|---|
+| Category counts per split, train-test overlap | `evaluation/split_checks.py` | `revision/split_checks/` |
+| Recall near sliding-window edges | `evaluation/window_edges.py` | `revision/window_edges/` |
+| JBZ re-annotation from scratch, pre-tags against final annotations, ZGT annotation passes | `evaluation/annotation_audit/` | `revision/jbz_reannotation/`, `revision/jbz_pretags/`, `revision/zgt_passes/` |
+| Paired bootstrap against each comparator | `evaluation/baselines/paired_bootstrap.py` | `revision/paired_bootstrap/` |
+| DEDUCE with extended lookup lists | `evaluation/baselines/deduce/run_deduce_extended.py` | `revision/deduce_extended/` |
+| Bootstrap intervals for added systems | `evaluation/add_system_ci.py` | `predictions/bootstrap_cis_v3.json` |
+| Repeat-string attack and coherence of the surrogate output | `evaluation/attacks/` | `revision/attacks/` |
+| Reader study: residual spans, pooled test and power | `evaluation/readerstudy/summarise_residual.py`, `evaluation/readerstudy/pooled_random_baseline.py` | `revision/reader_pooled.txt` |
+| Training seeds and ablations (internal test set) | `scripts/make_revision_runs.py`, `evaluation/score_revision_runs.py`, `evaluation/per_tag_revision_runs.py` | `revision/revision_runs/` |
+| Seeds and ablations on the external test set | `scripts/jbz_cluster/`, `evaluation/score_jbz_runs.py`, `evaluation/jbz_label_confusion.py` | `revision/revision_runs/jbz_*` |
+| Check a Docker pipeline run against the evaluation predictions | `evaluation/compare_docker_runs.py` | printed only |
 
 ## Rebuilding the Docker training image
 

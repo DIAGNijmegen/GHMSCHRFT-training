@@ -1,0 +1,564 @@
+{
+  "main": {
+    "n_cases": 980,
+    "n_cases_in_subset": 980,
+    "gold": 4752,
+    "detected": 1616,
+    "detection_recall": 0.3400673400673401,
+    "detection_recall_ci95": [
+      0.3158338604258908,
+      0.36625855986719236
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 1021,
+        "detected": 293,
+        "recall": 0.28697355533790403,
+        "ci95": [
+          0.24752475247524752,
+          0.32954545454545453
+        ]
+      },
+      "DATUM": {
+        "gold": 2406,
+        "detected": 950,
+        "recall": 0.3948462177888612,
+        "ci95": [
+          0.36182336182336183,
+          0.4294282287085166
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 72,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 28,
+        "detected": 19,
+        "recall": 0.6785714285714286,
+        "ci95": [
+          0.45161290322580644,
+          0.9
+        ]
+      },
+      "LOCATIE": {
+        "gold": 24,
+        "detected": 6,
+        "recall": 0.25,
+        "ci95": [
+          0.043478260869565216,
+          0.5
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 265,
+        "detected": 10,
+        "recall": 0.03773584905660377,
+        "ci95": [
+          0.015625,
+          0.06439393939393939
+        ]
+      },
+      "ID": {
+        "gold": 936,
+        "detected": 338,
+        "recall": 0.3611111111111111,
+        "ci95": [
+          0.31483253588516746,
+          0.40856844305120166
+        ]
+      }
+    },
+    "precision": {
+      "detection_precision": 0.8060218491873168,
+      "pred": 3753,
+      "overlap": 3025,
+      "pure_fp": 728,
+      "fp_tokens": 1043,
+      "tokens": 288582,
+      "gold": 4899,
+      "n_cases": 980,
+      "detection_precision_ci95": [
+        0.7803270042194093,
+        0.8300512543835986
+      ],
+      "pure_fp_per_report": 0.7428571428571429
+    }
+  },
+  "rumc_radiology": {
+    "n_cases": 238,
+    "n_cases_in_subset": 238,
+    "gold": 256,
+    "detected": 159,
+    "detection_recall": 0.62109375,
+    "detection_recall_ci95": [
+      0.5504201680672269,
+      0.6914893617021277
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 39,
+        "detected": 22,
+        "recall": 0.5641025641025641,
+        "ci95": [
+          0.36363636363636365,
+          0.7586206896551724
+        ]
+      },
+      "DATUM": {
+        "gold": 201,
+        "detected": 132,
+        "recall": 0.6567164179104478,
+        "ci95": [
+          0.5780141843971631,
+          0.7388059701492538
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 8,
+        "detected": 3,
+        "recall": 0.375,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "LOCATIE": {
+        "gold": 4,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 4,
+        "detected": 2,
+        "recall": 0.5,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "ID": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      }
+    }
+  },
+  "rumc_radiology_old": {
+    "n_cases": 304,
+    "n_cases_in_subset": 304,
+    "gold": 410,
+    "detected": 244,
+    "detection_recall": 0.5951219512195122,
+    "detection_recall_ci95": [
+      0.5308924485125858,
+      0.6593406593406593
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 29,
+        "detected": 13,
+        "recall": 0.4482758620689655,
+        "ci95": [
+          0.24,
+          0.6666666666666666
+        ]
+      },
+      "DATUM": {
+        "gold": 370,
+        "detected": 227,
+        "recall": 0.6135135135135135,
+        "ci95": [
+          0.5456852791878173,
+          0.6848137535816619
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 1,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 6,
+        "detected": 4,
+        "recall": 0.6666666666666666,
+        "ci95": [
+          0.0,
+          1.0
+        ]
+      },
+      "LOCATIE": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 4,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ID": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      }
+    }
+  },
+  "rumc_radiology_all": {
+    "n_cases": 542,
+    "n_cases_in_subset": 542,
+    "gold": 666,
+    "detected": 403,
+    "detection_recall": 0.6051051051051051,
+    "detection_recall_ci95": [
+      0.556836902800659,
+      0.6529411764705882
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 68,
+        "detected": 35,
+        "recall": 0.5147058823529411,
+        "ci95": [
+          0.3670886075949367,
+          0.6585365853658537
+        ]
+      },
+      "DATUM": {
+        "gold": 571,
+        "detected": 359,
+        "recall": 0.6287215411558669,
+        "ci95": [
+          0.5766550522648084,
+          0.6832669322709163
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 1,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 14,
+        "detected": 7,
+        "recall": 0.5,
+        "ci95": [
+          0.18181818181818182,
+          0.8421052631578947
+        ]
+      },
+      "LOCATIE": {
+        "gold": 4,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 8,
+        "detected": 2,
+        "recall": 0.25,
+        "ci95": [
+          0.0,
+          0.6
+        ]
+      },
+      "ID": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      }
+    }
+  },
+  "rumc_pathology": {
+    "n_cases": 199,
+    "n_cases_in_subset": 199,
+    "gold": 1517,
+    "detected": 289,
+    "detection_recall": 0.1905075807514832,
+    "detection_recall_ci95": [
+      0.15920398009950248,
+      0.22446324007807417
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 526,
+        "detected": 70,
+        "recall": 0.13307984790874525,
+        "ci95": [
+          0.09727626459143969,
+          0.17495711835334476
+        ]
+      },
+      "DATUM": {
+        "gold": 571,
+        "detected": 200,
+        "recall": 0.3502626970227671,
+        "ci95": [
+          0.29491525423728815,
+          0.4079861111111111
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "LOCATIE": {
+        "gold": 0,
+        "detected": 0,
+        "recall": NaN,
+        "ci95": [
+          NaN,
+          NaN
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 107,
+        "detected": 1,
+        "recall": 0.009345794392523364,
+        "ci95": [
+          0.0,
+          0.03
+        ]
+      },
+      "ID": {
+        "gold": 313,
+        "detected": 18,
+        "recall": 0.05750798722044728,
+        "ci95": [
+          0.026515151515151516,
+          0.0932475884244373
+        ]
+      }
+    }
+  },
+  "zgt": {
+    "n_cases": 239,
+    "n_cases_in_subset": 239,
+    "gold": 2569,
+    "detected": 924,
+    "detection_recall": 0.35967302452316074,
+    "detection_recall_ci95": [
+      0.3246297739672642,
+      0.3949447077409163
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 427,
+        "detected": 188,
+        "recall": 0.44028103044496486,
+        "ci95": [
+          0.36511627906976746,
+          0.5194508009153318
+        ]
+      },
+      "DATUM": {
+        "gold": 1264,
+        "detected": 391,
+        "recall": 0.30933544303797467,
+        "ci95": [
+          0.2637766348273328,
+          0.3592964824120603
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 71,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 14,
+        "detected": 12,
+        "recall": 0.8571428571428571,
+        "ci95": [
+          0.5555555555555556,
+          1.0
+        ]
+      },
+      "LOCATIE": {
+        "gold": 20,
+        "detected": 6,
+        "recall": 0.3,
+        "ci95": [
+          0.05263157894736842,
+          0.56
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 150,
+        "detected": 7,
+        "recall": 0.04666666666666667,
+        "ci95": [
+          0.012903225806451613,
+          0.08917197452229299
+        ]
+      },
+      "ID": {
+        "gold": 623,
+        "detected": 320,
+        "recall": 0.5136436597110754,
+        "ci95": [
+          0.47217537942664417,
+          0.5533230293663061
+        ]
+      }
+    }
+  },
+  "jbz": {
+    "n_cases": 340,
+    "n_cases_in_subset": 340,
+    "gold": 1657,
+    "detected": 826,
+    "detection_recall": 0.4984912492456246,
+    "detection_recall_ci95": [
+      0.4579033134166214,
+      0.5371046228710462
+    ],
+    "per_category": {
+      "PERSOON": {
+        "gold": 559,
+        "detected": 259,
+        "recall": 0.46332737030411447,
+        "ci95": [
+          0.4114583333333333,
+          0.5172413793103449
+        ]
+      },
+      "DATUM": {
+        "gold": 807,
+        "detected": 500,
+        "recall": 0.6195786864931846,
+        "ci95": [
+          0.549685534591195,
+          0.687960687960688
+        ]
+      },
+      "LEEFTIJD": {
+        "gold": 78,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "TELEFOONNUMMER": {
+        "gold": 21,
+        "detected": 1,
+        "recall": 0.047619047619047616,
+        "ci95": [
+          0.0,
+          0.15789473684210525
+        ]
+      },
+      "LOCATIE": {
+        "gold": 5,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ZIEKENHUIS": {
+        "gold": 12,
+        "detected": 0,
+        "recall": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "ID": {
+        "gold": 175,
+        "detected": 66,
+        "recall": 0.37714285714285717,
+        "ci95": [
+          0.33714285714285713,
+          0.41346153846153844
+        ]
+      }
+    },
+    "precision": {
+      "detection_precision": 0.8352357320099255,
+      "pred": 2015,
+      "overlap": 1683,
+      "pure_fp": 332,
+      "fp_tokens": 662,
+      "tokens": 95765,
+      "gold": 1818,
+      "n_cases": 340,
+      "detection_precision_ci95": [
+        0.8085618085618086,
+        0.8611799702528508
+      ],
+      "pure_fp_per_report": 0.9764705882352941
+    }
+  }
+}
